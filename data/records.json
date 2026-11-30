@@ -1,7 +1,202 @@
 {
-  "generated_at": "2026-11-27 18:58:07",
-  "count": 4484,
+  "generated_at": "2026-11-30 21:31:21",
+  "count": 4489,
   "records": [
+    {
+      "id": "cninfo:1225695362",
+      "subject_name": "中信海直",
+      "subject_type": "A股上市公司",
+      "stock_code": "000099",
+      "bond_code": "",
+      "region": "广东",
+      "industry": "交通运输、仓储和邮政业-航空运输业",
+      "announcement_date": "2026-11-30",
+      "title": "关于与中海油国际融资租赁有限公司签署框架协议暨关联交易的公告",
+      "source": "巨潮资讯",
+      "source_url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=000099&announcementId=1225695362",
+      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-01/1225695362.PDF",
+      "matched_keywords": [
+        "租赁融资",
+        "融资租赁",
+        "融资租赁业务"
+      ],
+      "matched_position": "标题+正文",
+      "announcement_type": "关联交易",
+      "lease_role": "承租人",
+      "amount": "10亿元",
+      "term": "未披露",
+      "counterparty": "中海油国际融资租赁",
+      "leased_asset": "未披露",
+      "related_party": "是",
+      "guarantee_or_collateral": "未披露",
+      "summary": "中信海直公告涉及关联交易，金额10亿元，交易对手为中海油国际融资租赁，构成关联交易。",
+      "risk_labels": [
+        "关联交易",
+        "利率未披露",
+        "大额融资"
+      ],
+      "review_status": "已复核官方公告",
+      "snippets": [
+        "[标题] 关于与中海油国际融资租赁有限公司签署框架协议暨关联交易的公告",
+        "[正文] 1 证券代码：000099 证券简称：中信海直公告编号：2026-057 中信海洋直升机股份有限公司关于与中海油国际融资租赁有限公司签署框架协议暨关联交易的公告本公司及董事会全体成员保证信息披露的内容真实、准确和完整，没有虚假记载、误导性陈述或重大遗漏。 为满足中信海洋直升机股份有限公司（以下简称“公司”）市场需求、补充公司运力。公司拟与中海",
+        "[正文] 区）兰州道 566 号津驰园 3#库南侧办公区 305 法定代表人：朱闻达统一社会信用代码：911201160915962591 经营范围：融资租赁业务；租赁业务；向国内外购买租赁财产；租赁财产的残值处理及维修；租赁交易咨询；兼营与主营业务相关的保理业务。 （二）股权情况海油租赁注册资本为 27 亿元，公司位于北京市东城区，公司注册地址位于天津自贸试验区（东疆综合保税区"
+      ],
+      "attention_level": "B",
+      "notes": "地区和行业来自东方财富公司资料：注册地省份、证监会行业分类"
+    },
+    {
+      "id": "cninfo:1225695363",
+      "subject_name": "中信海直",
+      "subject_type": "A股上市公司",
+      "stock_code": "000099",
+      "bond_code": "",
+      "region": "广东",
+      "industry": "交通运输、仓储和邮政业-航空运输业",
+      "announcement_date": "2026-11-30",
+      "title": "关于与中信金融租赁有限公司签署框架协议暨关联交易的公告",
+      "source": "巨潮资讯",
+      "source_url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=000099&announcementId=1225695363",
+      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-01/1225695363.PDF",
+      "matched_keywords": [
+        "融资租赁",
+        "金融租赁"
+      ],
+      "matched_position": "标题+正文",
+      "announcement_type": "关联交易",
+      "lease_role": "承租人",
+      "amount": "10亿元",
+      "term": "未披露",
+      "counterparty": "中信金融租赁",
+      "leased_asset": "未披露",
+      "related_party": "是",
+      "guarantee_or_collateral": "未披露",
+      "summary": "中信海直公告涉及关联交易，金额10亿元，交易对手为中信金融租赁，构成关联交易。",
+      "risk_labels": [
+        "关联交易",
+        "利率未披露",
+        "大额融资"
+      ],
+      "review_status": "已复核官方公告",
+      "snippets": [
+        "[正文] 构成关联交易。 （五）中信金租不属于失信被执行人。 三、框架协议的主要内容 （一）具体事项中信海直与中信金租经营性租赁服务年度租金上限金额和融资租赁服务年度租金上限及其他关联交易条款。 （二）协议期限本框架协议自生效之日起至 2028 年 12 月 31 日。 （三）协议金额 3 自协议生效之日起至 2028 年 12 月 31 日，每个自然年度内融资租赁服务年度租",
+        "[标题] 关于与中信金融租赁有限公司签署框架协议暨关联交易的公告",
+        "[正文] 1 证券代码：000099 证券简称：中信海直公告编号：2026-056 中信海洋直升机股份有限公司关于与中信金融租赁有限公司签署框架协议暨关联交易的公告本公司及董事会全体成员保证信息披露的内容真实、准确和完整，没有虚假记载、误导性陈述或重大遗漏。 为满足中信海洋直升机股份有限公司（以下简称“公司”）市场需求、补充公司运力。公司拟与中信"
+      ],
+      "attention_level": "B",
+      "notes": "地区和行业来自东方财富公司资料：注册地省份、证监会行业分类"
+    },
+    {
+      "id": "hkex:2026113000540",
+      "subject_name": "中信股份",
+      "subject_type": "港股上市公司",
+      "stock_code": "00267",
+      "bond_code": "",
+      "region": "待补充",
+      "industry": "待补充",
+      "announcement_date": "2026-11-30",
+      "title": "海外監管公告 – 中信海洋直升機股份有限公司關於與中信金融租賃有限公司簽署框架協議暨關聯交易的公告",
+      "source": "港交所披露易",
+      "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113000540_c.pdf",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113000540_c.pdf",
+      "matched_keywords": [
+        "金融租賃"
+      ],
+      "matched_position": "标题+正文",
+      "announcement_type": "融资租赁交易",
+      "lease_role": "交易对手",
+      "amount": "未披露",
+      "term": "未披露",
+      "counterparty": "未披露",
+      "leased_asset": "未披露",
+      "related_party": "是",
+      "guarantee_or_collateral": "未披露",
+      "summary": "中信股份公告涉及融资租赁交易，角色为交易对手。",
+      "risk_labels": [
+        "关联交易",
+        "利率未披露"
+      ],
+      "review_status": "已复核官方公告",
+      "snippets": [
+        "[标题] 海外監管公告 – 中信海洋直升機股份有限公司關於與中信金融租賃有限公司簽署框架協議暨關聯交易的公告",
+        "[正文] 海外監管公告此乃中信海洋直升機股份有限公司在二零二六年十一月三十日登載於中華人民共和國深圳證券交易所網站（www.szse.cn）關於與中信金融租賃有限公司簽署框架協議暨關聯交易的公告。中信海洋直升機股份有限公司為中國中信股份有限公司的附屬公司。 1 证券代码：000099 证券简称：中信海直公告编号：2026-056 中信海洋直升机股份有限公司关于与中信金融租赁有限公司签署框架协议暨"
+      ],
+      "attention_level": "B",
+      "notes": "披露易官方标题搜索"
+    },
+    {
+      "id": "hkex:2026113000560",
+      "subject_name": "中信股份",
+      "subject_type": "港股上市公司",
+      "stock_code": "00267",
+      "bond_code": "",
+      "region": "待补充",
+      "industry": "待补充",
+      "announcement_date": "2026-11-30",
+      "title": "海外監管公告 – 中信海洋直升機股份有限公司關於與中海油國際融資租賃有限公司簽署框架協議暨關聯交易的公告",
+      "source": "港交所披露易",
+      "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113000560_c.pdf",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113000560_c.pdf",
+      "matched_keywords": [
+        "融資租賃"
+      ],
+      "matched_position": "标题+正文",
+      "announcement_type": "融资租赁交易",
+      "lease_role": "交易对手",
+      "amount": "未披露",
+      "term": "未披露",
+      "counterparty": "未披露",
+      "leased_asset": "未披露",
+      "related_party": "是",
+      "guarantee_or_collateral": "未披露",
+      "summary": "中信股份公告涉及融资租赁交易，角色为交易对手。",
+      "risk_labels": [
+        "关联交易",
+        "利率未披露"
+      ],
+      "review_status": "已复核官方公告",
+      "snippets": [
+        "[标题] 海外監管公告 – 中信海洋直升機股份有限公司關於與中海油國際融資租賃有限公司簽署框架協議暨關聯交易的公告",
+        "[正文] 管公告此乃中信海洋直升機股份有限公司在二零二六年十一月三十日登載於中華人民共和國深圳證券交易所網站（www.szse.cn）關於與中海油國際融資租賃有限公司簽署框架協議暨關聯交易的公告。 中信海洋直升機股份有限公司為中國中信股份有限公司的附屬公司。 1 证券代码：000099 证券简称：中信海直公告编号：2026-057 中信海洋直升机股份有限公司关于与中海油国际融资租赁有限公司签署框"
+      ],
+      "attention_level": "B",
+      "notes": "披露易官方标题搜索"
+    },
+    {
+      "id": "hkex:2026113002129",
+      "subject_name": "中關村科技租賃",
+      "subject_type": "港股上市公司",
+      "stock_code": "01601",
+      "bond_code": "",
+      "region": "待补充",
+      "industry": "待补充",
+      "announcement_date": "2026-11-30",
+      "title": "須予披露交易 採購協議及融資租賃交易",
+      "source": "港交所披露易",
+      "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113002129_c.pdf",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113002129_c.pdf",
+      "matched_keywords": [
+        "融資租賃"
+      ],
+      "matched_position": "标题+正文",
+      "announcement_type": "融资租赁交易",
+      "lease_role": "交易对手",
+      "amount": "未披露",
+      "term": "未披露",
+      "counterparty": "未披露",
+      "leased_asset": "未披露",
+      "related_party": "未披露",
+      "guarantee_or_collateral": "未披露",
+      "summary": "中關村科技租賃公告涉及融资租赁交易，角色为交易对手。",
+      "risk_labels": [
+        "利率未披露"
+      ],
+      "review_status": "已复核官方公告",
+      "snippets": [
+        "[标题] 須予披露交易 採購協議及融資租賃交易"
+      ],
+      "attention_level": "C",
+      "notes": "披露易官方标题搜索"
+    },
     {
       "id": "hkex:2026112701131",
       "subject_name": "METROPOLIS CAP",
