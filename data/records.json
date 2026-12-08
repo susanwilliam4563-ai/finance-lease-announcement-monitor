@@ -1,7 +1,167 @@
 {
-  "generated_at": "2026-12-08 04:30:41",
-  "count": 4506,
+  "generated_at": "2026-12-08 16:42:32",
+  "count": 4510,
   "records": [
+    {
+      "id": "hkex:2026120801538",
+      "subject_name": "中國船舶租賃",
+      "subject_type": "港股上市公司",
+      "stock_code": "03877",
+      "bond_code": "",
+      "region": "待补充",
+      "industry": "待补充",
+      "announcement_date": "2026-12-08",
+      "title": "有關船舶的售後租回的 須予披露交易及 規則13.18公告的補充公告",
+      "source": "港交所披露易",
+      "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1208/2026120801538_c.pdf",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1208/2026120801538_c.pdf",
+      "matched_keywords": [
+        "售後租回",
+        "融資租賃"
+      ],
+      "matched_position": "标题+正文",
+      "announcement_type": "售后回租",
+      "lease_role": "承租人",
+      "amount": "未披露",
+      "term": "120個月",
+      "counterparty": "未披露",
+      "leased_asset": "未披露",
+      "related_party": "未披露",
+      "guarantee_or_collateral": "提供担保",
+      "summary": "中國船舶租賃公告涉及售后回租，角色为承租人，期限120個月。",
+      "risk_labels": [
+        "利率未披露",
+        "售后回租",
+        "提供担保"
+      ],
+      "review_status": "已复核官方公告",
+      "snippets": [
+        "[标题] 有關船舶的售後租回的 須予披露交易及 規則13.18公告的補充公告",
+        "[正文]  ） CSSC (Hong Kong) Shipping Company Limited 中國船舶集團 （香港） 航運租賃有限公司有關船舶的售後租回的須予披露交易及規則13.18公告的補充公告兹提述本公司日期為二零二六年六月三十日之公告 ， 內容有關先前披露的售後租回交易 。 董事會欣然宣佈 ， 於二零二六年十二月八日 （交易時段後） ， 本公司的全資特殊目的公司 Fortune VL",
+        "[正文]  租金利息及其項下的其他開支） 乃由承租人與 Fortune VLAC II參考 (i)根據造船合約的船舶造船價；及 (ii) 業內可資比較融資租賃服務的現行市價 ， 經公平磋商後釐定 。 擔保就協議備忘錄及光船租賃協議項下擬進行的交易 ， Jaldhi Overseas 及 Kumud Holdings 將作為擔保人以 Fortune VLAC II 為受益人訂立兩份擔保及彌償契據 "
+      ],
+      "attention_level": "C",
+      "notes": "披露易官方标题搜索"
+    },
+    {
+      "id": "hkex:2026120801456",
+      "subject_name": "中關村科技租賃",
+      "subject_type": "港股上市公司",
+      "stock_code": "01601",
+      "bond_code": "",
+      "region": "待补充",
+      "industry": "待补充",
+      "announcement_date": "2026-12-08",
+      "title": "須予披露交易 融資租賃交易",
+      "source": "港交所披露易",
+      "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1208/2026120801456_c.pdf",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1208/2026120801456_c.pdf",
+      "matched_keywords": [
+        "融資租賃"
+      ],
+      "matched_position": "标题+正文",
+      "announcement_type": "融资租赁交易",
+      "lease_role": "交易对手",
+      "amount": "未披露",
+      "term": "未披露",
+      "counterparty": "未披露",
+      "leased_asset": "未披露",
+      "related_party": "未披露",
+      "guarantee_or_collateral": "未披露",
+      "summary": "中關村科技租賃公告涉及融资租赁交易，角色为交易对手。",
+      "risk_labels": [
+        "利率未披露"
+      ],
+      "review_status": "已复核官方公告",
+      "snippets": [
+        "[标题] 須予披露交易 融資租賃交易"
+      ],
+      "attention_level": "C",
+      "notes": "披露易官方标题搜索"
+    },
+    {
+      "id": "cninfo:1225714414",
+      "subject_name": "亚星化学",
+      "subject_type": "A股上市公司",
+      "stock_code": "600319",
+      "bond_code": "",
+      "region": "山东",
+      "industry": "制造业-化学原料和化学制品制造业",
+      "announcement_date": "2026-12-08",
+      "title": "潍坊亚星化学股份有限公司关于子公司办理融资租赁业务并为其提供担保的公告",
+      "source": "巨潮资讯",
+      "source_url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=600319&announcementId=1225714414",
+      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-09/1225714414.PDF",
+      "matched_keywords": [
+        "售后回租",
+        "租赁融资",
+        "融资租赁",
+        "融资租赁业务"
+      ],
+      "matched_position": "标题+正文",
+      "announcement_type": "售后回租",
+      "lease_role": "担保方",
+      "amount": "1亿元",
+      "term": "未披露",
+      "counterparty": "未披露",
+      "leased_asset": "未披露",
+      "related_party": "未披露",
+      "guarantee_or_collateral": "提供担保",
+      "summary": "亚星化学公告涉及售后回租，金额1亿元，涉及提供担保。",
+      "risk_labels": [
+        "利率未披露",
+        "售后回租",
+        "大额融资",
+        "子公司承租",
+        "对外担保"
+      ],
+      "review_status": "已复核官方公告",
+      "snippets": [
+        "[正文] 一）担保的基本情况为补充生产经营资金，潍坊亚星化学股份有限公司（以下简称“公司”）控股子公司亚星新材料用自有的化工生产设备资产作为租赁物，以售后回租方式向国泰租赁有限公司（以下称“国泰租赁”）办理融资租赁业务，融资金额合计不超过人民币 1 亿元，期限 2 年，实际融资金额和成本以合同约定为准。公司拟为亚星新材料上述业务提供连带责任担保，担保额度不超过人民币 1 亿元",
+        "[标题] 潍坊亚星化学股份有限公司关于子公司办理融资租赁业务并为其提供担保的公告",
+        "[正文] 证券代码：600319 证券简称：亚星化学公告编号：2026-047 潍坊亚星化学股份有限公司关于子公司办理融资租赁业务并为其提供担保的公告本公司董事会及全体董事保证本公告内容不存在任何虚假记载、误导性陈述或者重大遗漏，并对其内容的真实性、准确性和完整性承担法律责任。 重要内容提示：  担保对象及基本情况被担保人名称本次担保金额实际",
+        "[标题] 潍坊亚星化学股份有限公司关于子公司办理融资租赁业务并为其提供担保的公告",
+        "[正文] 证券代码：600319 证券简称：亚星化学公告编号：2026-047 潍坊亚星化学股份有限公司关于子公司办理融资租赁业务并为其提供担保的公告本公司董事会及全体董事保证本公告内容不存在任何虚假记载、误导性陈述或者重大遗漏，并对其内容的真实性、准确性和完整性承担法律责任。 重要内容提示：  担保对象及基本情况被担保人名称本次担保金额实际为其"
+      ],
+      "attention_level": "A",
+      "notes": "地区和行业来自东方财富公司资料：注册地省份、证监会行业分类"
+    },
+    {
+      "id": "hkex:2026120801430",
+      "subject_name": "華油能源",
+      "subject_type": "港股上市公司",
+      "stock_code": "01251",
+      "bond_code": "",
+      "region": "待补充",
+      "industry": "待补充",
+      "announcement_date": "2026-12-08",
+      "title": "須予披露交易 融資租賃交易",
+      "source": "港交所披露易",
+      "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1208/2026120801430_c.pdf",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1208/2026120801430_c.pdf",
+      "matched_keywords": [
+        "融資租賃"
+      ],
+      "matched_position": "标题+正文",
+      "announcement_type": "融资租赁交易",
+      "lease_role": "交易对手",
+      "amount": "未披露",
+      "term": "未披露",
+      "counterparty": "未披露",
+      "leased_asset": "未披露",
+      "related_party": "未披露",
+      "guarantee_or_collateral": "未披露",
+      "summary": "華油能源公告涉及融资租赁交易，角色为交易对手。",
+      "risk_labels": [
+        "利率未披露"
+      ],
+      "review_status": "已复核官方公告",
+      "snippets": [
+        "[标题] 須予披露交易 融資租賃交易"
+      ],
+      "attention_level": "C",
+      "notes": "披露易官方标题搜索"
+    },
     {
       "id": "cninfo:1225710577",
       "subject_name": "九洲集团",
