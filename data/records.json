@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11 00:11:36",
-  "count": 4521,
+  "generated_at": "2026-12-11 15:02:35",
+  "count": 4522,
   "records": [
     {
       "id": "hkex:2026121100124",
@@ -36,6 +36,42 @@
       "snippets": [
         "[标题] 終止2027年固定資產售後租回框架協議",
         "[正文]  Holding Limited ٰ΅˾໮j 6909  ϵ੻лછٰϞࠢʮ̡ ׵කਟ໊ࢥൗ̅ϓͭٙϞࠢʮ̡ 終止2027 年固定資產售後租回框架協議茲提述百得利控股有限公司（「本公司」）日期為2026 年10月12日的公告（「該公告」）， 內容有關（其中包括）訂立2027 年固定資產售後租回框架協議。除另有指明外，本公告所用詞彙與該公告所界定者具有相同涵義。 於2026 年12"
+      ],
+      "attention_level": "C",
+      "notes": "披露易官方标题搜索"
+    },
+    {
+      "id": "hkex:2026121101578",
+      "subject_name": "立德教育",
+      "subject_type": "港股上市公司",
+      "stock_code": "01449",
+      "bond_code": "",
+      "region": "待补充",
+      "industry": "待补充",
+      "announcement_date": "2026-12-11",
+      "title": "須予披露交易 融資租賃安排（江蘇金租）",
+      "source": "港交所披露易",
+      "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121101578_c.pdf",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121101578_c.pdf",
+      "matched_keywords": [
+        "融資租賃"
+      ],
+      "matched_position": "标题+正文",
+      "announcement_type": "融资租赁交易",
+      "lease_role": "交易对手",
+      "amount": "未披露",
+      "term": "未披露",
+      "counterparty": "未披露",
+      "leased_asset": "未披露",
+      "related_party": "未披露",
+      "guarantee_or_collateral": "未披露",
+      "summary": "立德教育公告涉及融资租赁交易，角色为交易对手。",
+      "risk_labels": [
+        "利率未披露"
+      ],
+      "review_status": "已复核官方公告",
+      "snippets": [
+        "[标题] 須予披露交易 融資租賃安排（江蘇金租）"
       ],
       "attention_level": "C",
       "notes": "披露易官方标题搜索"
