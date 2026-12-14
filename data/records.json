@@ -1,7 +1,204 @@
 {
-  "generated_at": "2026-12-11 15:02:35",
-  "count": 4522,
+  "generated_at": "2026-12-14 22:38:07",
+  "count": 4527,
   "records": [
+    {
+      "id": "cninfo:1225726387",
+      "subject_name": "中力股份",
+      "subject_type": "A股上市公司",
+      "stock_code": "603194",
+      "bond_code": "",
+      "region": "浙江",
+      "industry": "制造业-通用设备制造业",
+      "announcement_date": "2026-12-14",
+      "title": "关于预计为客户提供融资租赁业务回购担保的公告",
+      "source": "巨潮资讯",
+      "source_url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=603194&announcementId=1225726387",
+      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225726387.PDF",
+      "matched_keywords": [
+        "租赁融资",
+        "融资租赁",
+        "融资租赁业务"
+      ],
+      "matched_position": "标题+正文",
+      "announcement_type": "担保公告",
+      "lease_role": "担保方",
+      "amount": "150,000万元",
+      "term": "未披露",
+      "counterparty": "具有相应业务资质的融资租赁",
+      "leased_asset": "未披露",
+      "related_party": "未披露",
+      "guarantee_or_collateral": "提供担保",
+      "summary": "中力股份公告涉及担保公告，金额150,000万元，交易对手为具有相应业务资质的融资租赁，涉及提供担保。",
+      "risk_labels": [
+        "利率未披露",
+        "对外担保"
+      ],
+      "review_status": "已复核官方公告",
+      "snippets": [
+        "[标题] 关于预计为客户提供融资租赁业务回购担保的公告",
+        "[正文] 证券代码：603194 证券简称：中力股份公告编号：2026-071 浙江中力机械股份有限公司关于预计 2027 年度为客户提供融资租赁业务回购担保的公告本公司董事会及全体董事保证本公告内容不存在任何虚假记载、误导性陈述或者重大遗漏，并对其内容的真实性、准确性和完整性承担法律责任。 重要内容提示：  浙江中力机械股份有限公司（以下简称“公司”） 部分客",
+        "[标题] 关于预计为客户提供融资租赁业务回购担保的公告",
+        "[正文] 证券代码：603194 证券简称：中力股份公告编号：2026-071 浙江中力机械股份有限公司关于预计 2027 年度为客户提供融资租赁业务回购担保的公告本公司董事会及全体董事保证本公告内容不存在任何虚假记载、误导性陈述或者重大遗漏，并对其内容的真实性、准确性和完整性承担法律责任。 重要内容提示：  浙江中力机械股份有限公司（以下简称“公司”） 部分客户系"
+      ],
+      "attention_level": "B",
+      "notes": "地区和行业来自东方财富公司资料：注册地省份、证监会行业分类"
+    },
+    {
+      "id": "hkex:2026121401256",
+      "subject_name": "中關村科技租賃",
+      "subject_type": "港股上市公司",
+      "stock_code": "01601",
+      "bond_code": "",
+      "region": "待补充",
+      "industry": "待补充",
+      "announcement_date": "2026-12-14",
+      "title": "須予披露交易 融資租賃交易",
+      "source": "港交所披露易",
+      "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1214/2026121401256_c.pdf",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1214/2026121401256_c.pdf",
+      "matched_keywords": [
+        "融資租賃"
+      ],
+      "matched_position": "标题+正文",
+      "announcement_type": "融资租赁交易",
+      "lease_role": "交易对手",
+      "amount": "未披露",
+      "term": "未披露",
+      "counterparty": "未披露",
+      "leased_asset": "未披露",
+      "related_party": "未披露",
+      "guarantee_or_collateral": "未披露",
+      "summary": "中關村科技租賃公告涉及融资租赁交易，角色为交易对手。",
+      "risk_labels": [
+        "利率未披露"
+      ],
+      "review_status": "已复核官方公告",
+      "snippets": [
+        "[标题] 須予披露交易 融資租賃交易"
+      ],
+      "attention_level": "C",
+      "notes": "披露易官方标题搜索"
+    },
+    {
+      "id": "cninfo:1225726111",
+      "subject_name": "先导基电",
+      "subject_type": "A股上市公司",
+      "stock_code": "600641",
+      "bond_code": "",
+      "region": "上海",
+      "industry": "制造业-有色金属冶炼和压延加工业",
+      "announcement_date": "2026-12-14",
+      "title": "上海先导基电科技股份有限公司关于为控股子公司融资租赁业务提供担保的公告",
+      "source": "巨潮资讯",
+      "source_url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=600641&announcementId=1225726111",
+      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225726111.PDF",
+      "matched_keywords": [
+        "租赁融资",
+        "融资租赁",
+        "融资租赁业务",
+        "融资租赁合同"
+      ],
+      "matched_position": "标题+正文",
+      "announcement_type": "担保公告",
+      "lease_role": "担保方",
+      "amount": "5,995万元",
+      "term": "未披露",
+      "counterparty": "张江租赁",
+      "leased_asset": "未披露",
+      "related_party": "未披露",
+      "guarantee_or_collateral": "提供担保",
+      "summary": "先导基电公告涉及担保公告，金额5,995万元，交易对手为张江租赁，涉及提供担保。",
+      "risk_labels": [
+        "利率未披露",
+        "子公司承租",
+        "对外担保"
+      ],
+      "review_status": "已复核官方公告",
+      "snippets": [
+        "[标题] 上海先导基电科技股份有限公司关于为控股子公司融资租赁业务提供担保的公告",
+        "[正文] 证券代码：600641 证券简称：先导基电公告编号：临 2026-127 上海先导基电科技股份有限公司关于为控股子公司融资租赁业务提供担保的公告本公司董事会及全体董事保证本公告内容不存在任何虚假记载、误导性陈述或者重大遗漏，并对其内容的真实性、准确性和完整性承担法律责任。 重要内容提示：  担保对象及基本情况被担保人名称本次担保金额实际为其提",
+        "[标题] 上海先导基电科技股份有限公司关于为控股子公司融资租赁业务提供担保的公告",
+        "[正文] 证券代码：600641 证券简称：先导基电公告编号：临 2026-127 上海先导基电科技股份有限公司关于为控股子公司融资租赁业务提供担保的公告本公司董事会及全体董事保证本公告内容不存在任何虚假记载、误导性陈述或者重大遗漏，并对其内容的真实性、准确性和完整性承担法律责任。 重要内容提示：  担保对象及基本情况被担保人名称本次担保金额实际为其提供的",
+        "[正文] 下简称“安徽万导”）与上海张江融资租赁有限公司（以下简称“张江租赁”）拟分别签订《保证合同》，约定为公司控股子公司元朔基电与张江租赁签订的《融资租赁合同（直租）》提供担保，担保措施为连带责任保证。担保范围包括主合同项下主债权及利息、债务人应支付的违约金（包括逾期利息）、合同终止金和损害赔偿金以及实现债权的费用（包括但不限于诉讼费、律师费、保全费、评估费、拍卖费、执行费、"
+      ],
+      "attention_level": "B",
+      "notes": "地区和行业来自东方财富公司资料：注册地省份、证监会行业分类"
+    },
+    {
+      "id": "cninfo:1225723697",
+      "subject_name": "渤海租赁",
+      "subject_type": "A股上市公司",
+      "stock_code": "000415",
+      "bond_code": "",
+      "region": "新疆",
+      "industry": "租赁和商务服务业-租赁业",
+      "announcement_date": "2026-12-14",
+      "title": "关于控股子公司Avolon Holdings Limited融资及对外担保的进展公告",
+      "source": "巨潮资讯",
+      "source_url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=000415&announcementId=1225723697",
+      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225723697.PDF",
+      "matched_keywords": [
+        "租赁融资",
+        "融资租赁"
+      ],
+      "matched_position": "元数据",
+      "announcement_type": "担保公告",
+      "lease_role": "担保方",
+      "amount": "4,535,122.60万元",
+      "term": "36个月",
+      "counterparty": "未披露",
+      "leased_asset": "未披露",
+      "related_party": "未披露",
+      "guarantee_or_collateral": "提供担保",
+      "summary": "渤海租赁公告涉及担保公告，金额4,535,122.60万元，期限36个月，涉及提供担保。",
+      "risk_labels": [
+        "利率未披露",
+        "子公司承租",
+        "对外担保",
+        "资产抵押"
+      ],
+      "review_status": "已复核官方公告",
+      "snippets": [],
+      "attention_level": "A",
+      "notes": "地区和行业来自东方财富公司资料：注册地省份、证监会行业分类"
+    },
+    {
+      "id": "hkex:2026121400790",
+      "subject_name": "百應控股",
+      "subject_type": "港股上市公司",
+      "stock_code": "08525",
+      "bond_code": "",
+      "region": "待补充",
+      "industry": "待补充",
+      "announcement_date": "2026-12-14",
+      "title": "有關融資租賃協議的須予披露交易",
+      "source": "港交所披露易",
+      "source_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1214/2026121400790_c.pdf",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1214/2026121400790_c.pdf",
+      "matched_keywords": [
+        "融資租賃"
+      ],
+      "matched_position": "标题+正文",
+      "announcement_type": "融资租赁交易",
+      "lease_role": "交易对手",
+      "amount": "未披露",
+      "term": "未披露",
+      "counterparty": "未披露",
+      "leased_asset": "未披露",
+      "related_party": "未披露",
+      "guarantee_or_collateral": "未披露",
+      "summary": "百應控股公告涉及融资租赁交易，角色为交易对手。",
+      "risk_labels": [
+        "利率未披露"
+      ],
+      "review_status": "已复核官方公告",
+      "snippets": [
+        "[标题] 有關融資租賃協議的須予披露交易"
+      ],
+      "attention_level": "C",
+      "notes": "披露易官方标题搜索"
+    },
     {
       "id": "hkex:2026121100124",
       "subject_name": "百得利控股",
