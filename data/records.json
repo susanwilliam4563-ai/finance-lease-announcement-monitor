@@ -1,7 +1,90 @@
 {
-  "generated_at": "2026-12-16 08:06:28",
-  "count": 4530,
+  "generated_at": "2026-12-16 18:56:48",
+  "count": 4532,
   "records": [
+    {
+      "id": "hkex:2026121601114",
+      "subject_name": "洲際船務",
+      "subject_type": "港股上市公司",
+      "stock_code": "02409",
+      "bond_code": "",
+      "region": "待补充",
+      "industry": "待补充",
+      "announcement_date": "2026-12-16",
+      "title": "須予披露交易 有關船舶的融資租賃安排",
+      "source": "港交所披露易",
+      "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1216/2026121601114_c.pdf",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1216/2026121601114_c.pdf",
+      "matched_keywords": [
+        "融資租賃"
+      ],
+      "matched_position": "标题+正文",
+      "announcement_type": "融资租赁交易",
+      "lease_role": "交易对手",
+      "amount": "未披露",
+      "term": "未披露",
+      "counterparty": "未披露",
+      "leased_asset": "未披露",
+      "related_party": "未披露",
+      "guarantee_or_collateral": "提供担保",
+      "summary": "洲際船務公告涉及融资租赁交易，角色为交易对手。",
+      "risk_labels": [
+        "提供担保"
+      ],
+      "review_status": "已复核官方公告",
+      "snippets": [
+        "[标题] 須予披露交易 有關船舶的融資租賃安排",
+        "[正文] Shipping Group Holdings Limited ݲყ୵ਕණྠછٰϞࠢʮ̡ ٰ΅˾໮j 2409  須予披露交易有關船舶的融資租賃安排融資租賃安排茲提述日期為2026 年6月26日有關收購船舶的公告。董事會宣佈，於2026 年12月 16 日（聯交所交易時段後），兩名相應租船人、賣方（均為本公司的間接全資附屬公司）、擁有人及本公司訂立融資租賃安排，據此，(1) 賣方同"
+      ],
+      "attention_level": "C",
+      "notes": "披露易官方标题搜索"
+    },
+    {
+      "id": "cninfo:1225729496",
+      "subject_name": "绿发电力",
+      "subject_type": "A股上市公司",
+      "stock_code": "000537",
+      "bond_code": "",
+      "region": "天津",
+      "industry": "电力、热力、燃气及水生产和供应业-电力、热力生产和供应业",
+      "announcement_date": "2026-12-16",
+      "title": "关于开展融资租赁业务的公告",
+      "source": "巨潮资讯",
+      "source_url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=000537&announcementId=1225729496",
+      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-17/1225729496.PDF",
+      "matched_keywords": [
+        "售后回租",
+        "租赁融资",
+        "融资租赁",
+        "融资租赁业务"
+      ],
+      "matched_position": "标题+正文",
+      "announcement_type": "售后回租",
+      "lease_role": "承租人",
+      "amount": "20亿元",
+      "term": "8年",
+      "counterparty": "未披露",
+      "leased_asset": "未披露",
+      "related_party": "是",
+      "guarantee_or_collateral": "资产抵押",
+      "summary": "绿发电力公告涉及售后回租，金额20亿元，期限8年，构成关联交易，涉及资产抵押。",
+      "risk_labels": [
+        "关联交易",
+        "售后回租",
+        "大额融资",
+        "资产抵押"
+      ],
+      "review_status": "已复核官方公告",
+      "snippets": [
+        "[正文] 资产的重大争议、诉讼或仲裁事项，不存在查封、冻结等司法措施。 四、交易的主要内容 1.融资主体：天津绿发电力集团股份有限公司 2.融资类型：售后回租 3.融资利率：不超过同期限银行贷款自律底线利率，最终以国新租赁批复为准。 4.融资期限：不超过 8 年 5.融资金额：20 亿元综合授信额度 6.还本付息方式：每半年还本付息一次，本金前少后多，不规则还款 7.融资用途",
+        "[标题] 关于开展融资租赁业务的公告",
+        "[正文] 债券代码：148562 债券简称：23 绿电 G1 债券代码：524531 债券简称：25 绿电 G1 天津绿发电力集团股份有限公司关于开展融资租赁业务的公告一、融资租赁业务概述为保障新能源项目建设资金需求，拓宽天津绿发电力集团股份有限公司（以下简称“公司”）融资渠道，2026 年 12 月 16 日公司召开第十一届董事会第三十四次会议，审议通过了《关于开展融资租赁",
+        "[标题] 关于开展融资租赁业务的公告",
+        "[正文] 债券代码：148562 债券简称：23 绿电 G1 债券代码：524531 债券简称：25 绿电 G1 天津绿发电力集团股份有限公司关于开展融资租赁业务的公告一、融资租赁业务概述为保障新能源项目建设资金需求，拓宽天津绿发电力集团股份有限公司（以下简称“公司”）融资渠道，2026 年 12 月 16 日公司召开第十一届董事会第三十四次会议，审议通过了《关于开展融资租赁业务"
+      ],
+      "attention_level": "A",
+      "notes": "地区和行业来自东方财富公司资料：注册地省份、证监会行业分类"
+    },
     {
       "id": "cninfo:1225729235",
       "subject_name": "蜂助手",
