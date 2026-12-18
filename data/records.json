@@ -1,7 +1,129 @@
 {
-  "generated_at": "2026-12-17 19:45:01",
-  "count": 4535,
+  "generated_at": "2026-12-18 12:42:37",
+  "count": 4538,
   "records": [
+    {
+      "id": "hkex:2026121801578",
+      "subject_name": "中關村科技租賃",
+      "subject_type": "港股上市公司",
+      "stock_code": "01601",
+      "bond_code": "",
+      "region": "待补充",
+      "industry": "待补充",
+      "announcement_date": "2026-12-18",
+      "title": "須予披露交易融資租賃交易",
+      "source": "港交所披露易",
+      "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121801578_c.pdf",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121801578_c.pdf",
+      "matched_keywords": [
+        "融資租賃"
+      ],
+      "matched_position": "标题+正文",
+      "announcement_type": "融资租赁交易",
+      "lease_role": "交易对手",
+      "amount": "未披露",
+      "term": "未披露",
+      "counterparty": "未披露",
+      "leased_asset": "未披露",
+      "related_party": "未披露",
+      "guarantee_or_collateral": "未披露",
+      "summary": "中關村科技租賃公告涉及融资租赁交易，角色为交易对手。",
+      "risk_labels": [
+        "利率未披露"
+      ],
+      "review_status": "已复核官方公告",
+      "snippets": [
+        "[标题] 須予披露交易融資租賃交易"
+      ],
+      "attention_level": "C",
+      "notes": "披露易官方标题搜索"
+    },
+    {
+      "id": "hkex:2026121801580",
+      "subject_name": "中關村科技租賃",
+      "subject_type": "港股上市公司",
+      "stock_code": "01601",
+      "bond_code": "",
+      "region": "待补充",
+      "industry": "待补充",
+      "announcement_date": "2026-12-18",
+      "title": "須予披露交易採購協議及融資租賃交易",
+      "source": "港交所披露易",
+      "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121801580_c.pdf",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121801580_c.pdf",
+      "matched_keywords": [
+        "融資租賃"
+      ],
+      "matched_position": "标题+正文",
+      "announcement_type": "融资租赁交易",
+      "lease_role": "交易对手",
+      "amount": "未披露",
+      "term": "未披露",
+      "counterparty": "未披露",
+      "leased_asset": "未披露",
+      "related_party": "未披露",
+      "guarantee_or_collateral": "未披露",
+      "summary": "中關村科技租賃公告涉及融资租赁交易，角色为交易对手。",
+      "risk_labels": [
+        "利率未披露"
+      ],
+      "review_status": "已复核官方公告",
+      "snippets": [
+        "[标题] 須予披露交易採購協議及融資租賃交易"
+      ],
+      "attention_level": "C",
+      "notes": "披露易官方标题搜索"
+    },
+    {
+      "id": "cninfo:1225734403",
+      "subject_name": "光智科技",
+      "subject_type": "A股上市公司",
+      "stock_code": "300489",
+      "bond_code": "",
+      "region": "浙江",
+      "industry": "制造业-计算机、通信和其他电子设备制造业",
+      "announcement_date": "2026-12-18",
+      "title": "关于控股子公司开展融资租赁业务接受关联方担保的公告",
+      "source": "巨潮资讯",
+      "source_url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=300489&announcementId=1225734403",
+      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-18/1225734403.PDF",
+      "matched_keywords": [
+        "售后回租",
+        "租赁融资",
+        "融资租赁",
+        "融资租赁业务",
+        "融资租赁合同",
+        "金融租赁"
+      ],
+      "matched_position": "标题+正文",
+      "announcement_type": "售后回租",
+      "lease_role": "担保方",
+      "amount": "18,149.61万元",
+      "term": "未披露",
+      "counterparty": "民生金融租赁股份有限公司",
+      "leased_asset": "未披露",
+      "related_party": "是",
+      "guarantee_or_collateral": "提供担保",
+      "summary": "光智科技公告涉及售后回租，金额18,149.61万元，交易对手为民生金融租赁股份有限公司，构成关联交易，涉及提供担保。",
+      "risk_labels": [
+        "关联交易",
+        "售后回租",
+        "子公司承租",
+        "对外担保",
+        "资产抵押"
+      ],
+      "review_status": "已复核官方公告",
+      "snippets": [
+        "[正文] 暨关联交易的议案》，2026年度公司及合并报表范围内子公司拟向各金融机构开展融资业务（业务类型包括但不限于银行借款、银行承兑汇票、融资租赁、售后回租等），公司实际控制人朱世会先生、 控股股东佛山粤邦投资有限公司、公司董事兼总经理朱世彬先生以及关联方广东先导稀材股份有限公司、广东先导先进材料股份有限公司、清远先导材料有限公司等公司实际控制人同一控制下的关联企业，拟对公",
+        "[标题] 关于控股子公司开展融资租赁业务接受关联方担保的公告",
+        "[正文] 1 证券代码：300489 证券简称：光智科技公告编号：2026-073 光智科技股份有限公司关于控股子公司开展融资租赁业务接受关联方担保的公告本公司及董事会全体成员保证信息披露的内容真实、准确、完整，没有虚假记载、误导性陈述或重大遗漏。 一、情况概述近日，光智科技股份有限公司（以下简称“公司”）控股子公司广东先锐科技有限公司（以下简称“",
+        "[标题] 关于控股子公司开展融资租赁业务接受关联方担保的公告",
+        "[正文] 1 证券代码：300489 证券简称：光智科技公告编号：2026-073 光智科技股份有限公司关于控股子公司开展融资租赁业务接受关联方担保的公告本公司及董事会全体成员保证信息披露的内容真实、准确、完整，没有虚假记载、误导性陈述或重大遗漏。 一、情况概述近日，光智科技股份有限公司（以下简称“公司”）控股子公司广东先锐科技有限公司（以下简称“先锐",
+        "[正文] 限公司（以下简称“公司”）控股子公司广东先锐科技有限公司（以下简称“先锐科技”）与民生金融租赁股份有限公司（以下简称 “民生金租”）签署了《融资租赁合同》和《抵押合同》，先锐科技与民生金租开展设备融资租赁业务，融资金额为人民币18,149.61万元。先锐科技以其有权处分的财产设定抵押，为本次融资租赁合同项下抵押权人民生金租对承租人先锐科技享有的全部债权提供抵押担保。公司"
+      ],
+      "attention_level": "A",
+      "notes": "地区和行业来自东方财富公司资料：注册地省份、证监会行业分类"
+    },
     {
       "id": "hkex:2026121701546",
       "subject_name": "百應控股",
