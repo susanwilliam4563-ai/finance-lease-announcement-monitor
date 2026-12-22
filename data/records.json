@@ -1,7 +1,166 @@
 {
-  "generated_at": "2026-12-21 22:38:38",
-  "count": 4541,
+  "generated_at": "2026-12-22 19:18:13",
+  "count": 4545,
   "records": [
+    {
+      "id": "hkex:2026122201116",
+      "subject_name": "中國船舶租賃",
+      "subject_type": "港股上市公司",
+      "stock_code": "03877",
+      "bond_code": "",
+      "region": "待补充",
+      "industry": "待补充",
+      "announcement_date": "2026-12-22",
+      "title": "須予披露交易 有關 兩艘船舶的售後租回",
+      "source": "港交所披露易",
+      "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1222/2026122201116_c.pdf",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1222/2026122201116_c.pdf",
+      "matched_keywords": [
+        "售後租回",
+        "融資租賃"
+      ],
+      "matched_position": "标题+正文",
+      "announcement_type": "售后回租",
+      "lease_role": "承租人",
+      "amount": "未披露",
+      "term": "120個月",
+      "counterparty": "未披露",
+      "leased_asset": "未披露",
+      "related_party": "未披露",
+      "guarantee_or_collateral": "提供担保",
+      "summary": "中國船舶租賃公告涉及售后回租，角色为承租人，期限120個月。",
+      "risk_labels": [
+        "利率未披露",
+        "售后回租",
+        "提供担保"
+      ],
+      "review_status": "已复核官方公告",
+      "snippets": [
+        "[标题] 須予披露交易 有關 兩艘船舶的售後租回",
+        "[正文] (Hong Kong) Shipping Company Limited 中國船舶集團 （香港） 航運租賃有限公司須予披露交易有關兩艘船舶的售後租回董事會欣然宣佈 ， 於二零二六年十二月二十二日 （交易時段後） ， 本公司全資擁有的特殊目的公司 Fortune Energetic I 及Fortune Energetic II 已與承租人訂立協議備忘錄及光船租賃協議 ， 據此 ，For",
+        "[正文] ortune Energetic II 經公平磋商後釐定 ， 當中已參考 (i)船舶根據相關造船合約的造船總價 ； 及 (ii)業內可資比較融資租賃服務的現行市場價格 。 擔保及其他抵押就協議備忘錄及光船租賃協議項下擬進行的交易而言 ， 擬訂立以下擔保及抵押文件： (i) 承租人與擁有人就船舶將予簽立的一般轉讓協議 ， 據此 ， 承租人須 （其中包括） 將其於(i) 船舶的盈利 、 保"
+      ],
+      "attention_level": "C",
+      "notes": "披露易官方标题搜索"
+    },
+    {
+      "id": "hkex:2026122200992",
+      "subject_name": "中國誠通發展集團",
+      "subject_type": "港股上市公司",
+      "stock_code": "00217",
+      "bond_code": "",
+      "region": "待补充",
+      "industry": "待补充",
+      "announcement_date": "2026-12-22",
+      "title": "須予披露交易 – 售後回租安排",
+      "source": "港交所披露易",
+      "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1222/2026122200992_c.pdf",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1222/2026122200992_c.pdf",
+      "matched_keywords": [
+        "售後回租"
+      ],
+      "matched_position": "标题+正文",
+      "announcement_type": "售后回租",
+      "lease_role": "交易对手",
+      "amount": "未披露",
+      "term": "未披露",
+      "counterparty": "未披露",
+      "leased_asset": "未披露",
+      "related_party": "未披露",
+      "guarantee_or_collateral": "未披露",
+      "summary": "中國誠通發展集團公告涉及售后回租，角色为交易对手。",
+      "risk_labels": [
+        "利率未披露",
+        "售后回租"
+      ],
+      "review_status": "已复核官方公告",
+      "snippets": [
+        "[标题] 須予披露交易 – 售後回租安排"
+      ],
+      "attention_level": "C",
+      "notes": "披露易官方标题搜索"
+    },
+    {
+      "id": "hkex:2026122201226",
+      "subject_name": "中國誠通發展集團",
+      "subject_type": "港股上市公司",
+      "stock_code": "00217",
+      "bond_code": "",
+      "region": "待补充",
+      "industry": "待补充",
+      "announcement_date": "2026-12-22",
+      "title": "主要交易：轉讓及售後回租安排",
+      "source": "港交所披露易",
+      "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1222/2026122201226_c.pdf",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1222/2026122201226_c.pdf",
+      "matched_keywords": [
+        "售後回租"
+      ],
+      "matched_position": "标题+正文",
+      "announcement_type": "售后回租",
+      "lease_role": "交易对手",
+      "amount": "未披露",
+      "term": "未披露",
+      "counterparty": "未披露",
+      "leased_asset": "未披露",
+      "related_party": "未披露",
+      "guarantee_or_collateral": "未披露",
+      "summary": "中國誠通發展集團公告涉及售后回租，角色为交易对手。",
+      "risk_labels": [
+        "利率未披露",
+        "售后回租"
+      ],
+      "review_status": "已复核官方公告",
+      "snippets": [
+        "[标题] 主要交易：轉讓及售後回租安排"
+      ],
+      "attention_level": "C",
+      "notes": "披露易官方标题搜索"
+    },
+    {
+      "id": "cninfo:1225737819",
+      "subject_name": "蓝帆医疗",
+      "subject_type": "A股上市公司",
+      "stock_code": "002382",
+      "bond_code": "",
+      "region": "山东",
+      "industry": "制造业-橡胶和塑料制品业",
+      "announcement_date": "2026-12-22",
+      "title": "关于公司及子公司为子公司开展融资租赁业务提供担保的进展公告",
+      "source": "巨潮资讯",
+      "source_url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=002382&announcementId=1225737819",
+      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-23/1225737819.PDF",
+      "matched_keywords": [
+        "租赁融资",
+        "融资租赁",
+        "融资租赁业务"
+      ],
+      "matched_position": "标题+正文",
+      "announcement_type": "担保公告",
+      "lease_role": "担保方",
+      "amount": "5,331.60万元",
+      "term": "未披露",
+      "counterparty": "上海鼎源融资租赁有限公司2、保证人：蓝帆医疗股份有限公司3、保证方式：连带责",
+      "leased_asset": "未披露",
+      "related_party": "未披露",
+      "guarantee_or_collateral": "提供担保",
+      "summary": "蓝帆医疗公告涉及担保公告，金额5,331.60万元，交易对手为上海鼎源融资租赁有限公司2、保证人：蓝帆医疗股份有限公司3、保证方式：连带责，涉及提供担保。",
+      "risk_labels": [
+        "利率未披露",
+        "子公司承租",
+        "对外担保",
+        "资产抵押"
+      ],
+      "review_status": "已复核官方公告",
+      "snippets": [
+        "[标题] 关于公司及子公司为子公司开展融资租赁业务提供担保的进展公告",
+        "[正文] 证券代码：002382 证券简称：蓝帆医疗公告编号：2026-098 蓝帆医疗股份有限公司关于公司及子公司为子公司开展融资租赁业务提供担保的进展公告本公司及董事会全体成员保证信息披露的内容真实、准确、完整，没有虚假记载、 误导性陈述或重大遗漏。 一、担保情况概述蓝帆医疗股份有限公司（以下简称“公司”）于2025年12月12日召开了第六届董事会第",
+        "[标题] 关于公司及子公司为子公司开展融资租赁业务提供担保的进展公告",
+        "[正文] 证券代码：002382 证券简称：蓝帆医疗公告编号：2026-098 蓝帆医疗股份有限公司关于公司及子公司为子公司开展融资租赁业务提供担保的进展公告本公司及董事会全体成员保证信息披露的内容真实、准确、完整，没有虚假记载、 误导性陈述或重大遗漏。 一、担保情况概述蓝帆医疗股份有限公司（以下简称“公司”）于2025年12月12日召开了第六届董事会第三十"
+      ],
+      "attention_level": "A",
+      "notes": "地区和行业来自东方财富公司资料：注册地省份、证监会行业分类"
+    },
     {
       "id": "hkex:2026122101239",
       "subject_name": "中國誠通發展集團",
