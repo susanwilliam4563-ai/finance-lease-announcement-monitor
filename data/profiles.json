@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 07:16:33",
+  "generated_at": "2026-12-23 14:53:51",
   "count": 616,
   "profiles": [
     {
@@ -5607,7 +5607,7 @@
       "market_cap_date": "2026-12-23",
       "market_cap_source": "腾讯证券公开行情",
       "profile_source": "东方财富公司资料及股东研究",
-      "fetched_at": "2026-12-22 11:33:54"
+      "fetched_at": "2026-12-23 14:53:35"
     },
     {
       "stock_code": "300190",
@@ -12810,7 +12810,7 @@
       "market_cap_date": "2026-12-23",
       "market_cap_source": "腾讯证券公开行情",
       "profile_source": "东方财富公司资料及股东研究",
-      "fetched_at": "2026-12-22 11:33:54"
+      "fetched_at": "2026-12-23 14:53:36"
     },
     {
       "stock_code": "920571",
