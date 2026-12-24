@@ -1,7 +1,152 @@
 {
-  "generated_at": "2026-12-23 14:53:51",
-  "count": 4548,
+  "generated_at": "2026-12-24 16:29:44",
+  "count": 4552,
   "records": [
+    {
+      "id": "hkex:2026122401164",
+      "subject_name": "中關村科技租賃",
+      "subject_type": "港股上市公司",
+      "stock_code": "01601",
+      "bond_code": "",
+      "region": "待补充",
+      "industry": "待补充",
+      "announcement_date": "2026-12-24",
+      "title": "須予披露交易 融資租賃交易",
+      "source": "港交所披露易",
+      "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122401164_c.pdf",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122401164_c.pdf",
+      "matched_keywords": [
+        "融資租賃"
+      ],
+      "matched_position": "标题+正文",
+      "announcement_type": "融资租赁交易",
+      "lease_role": "交易对手",
+      "amount": "未披露",
+      "term": "未披露",
+      "counterparty": "未披露",
+      "leased_asset": "未披露",
+      "related_party": "未披露",
+      "guarantee_or_collateral": "未披露",
+      "summary": "中關村科技租賃公告涉及融资租赁交易，角色为交易对手。",
+      "risk_labels": [
+        "利率未披露"
+      ],
+      "review_status": "已复核官方公告",
+      "snippets": [
+        "[标题] 須予披露交易 融資租賃交易"
+      ],
+      "attention_level": "C",
+      "notes": "披露易官方标题搜索"
+    },
+    {
+      "id": "cninfo:1225742926",
+      "subject_name": "大连重工",
+      "subject_type": "A股上市公司",
+      "stock_code": "002204",
+      "bond_code": "",
+      "region": "辽宁",
+      "industry": "制造业-通用设备制造业",
+      "announcement_date": "2026-12-24",
+      "title": "关于与关联方大连装备融资租赁有限公司诉讼执行完毕的公告",
+      "source": "巨潮资讯",
+      "source_url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=002204&announcementId=1225742926",
+      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-25/1225742926.PDF",
+      "matched_keywords": [
+        "租赁融资",
+        "融资租赁"
+      ],
+      "matched_position": "标题+正文",
+      "announcement_type": "融资租赁交易",
+      "lease_role": "承租人",
+      "amount": "未披露",
+      "term": "未披露",
+      "counterparty": "关联方大连装备融资租赁有限公司",
+      "leased_asset": "未披露",
+      "related_party": "未披露",
+      "guarantee_or_collateral": "提供担保",
+      "summary": "大连重工公告涉及融资租赁交易，交易对手为关联方大连装备融资租赁有限公司，涉及提供担保。",
+      "risk_labels": [
+        "对外担保"
+      ],
+      "review_status": "已复核官方公告",
+      "snippets": [
+        "[标题] 关于与关联方大连装备融资租赁有限公司诉讼执行完毕的公告",
+        "[正文] 第 1 页共 4 页证券代码：002204 证券简称：大连重工公告编号：2026-055 大连华锐重工集团股份有限公司关于与关联方大连装备融资租赁有限公司诉讼执行完毕的公告本公司及董事会全体成员保证信息披露的内容真实、准确、完整，没有虚假记载、 误导性陈述或重大遗漏。 特别提示： 1.案件所处的诉讼阶段：依据辽宁省大连市中级人民法院终审判决，诉讼案件执行完毕。 2"
+      ],
+      "attention_level": "C",
+      "notes": "地区和行业来自东方财富公司资料：注册地省份、证监会行业分类"
+    },
+    {
+      "id": "hkex:2026122400982",
+      "subject_name": "環球醫療",
+      "subject_type": "港股上市公司",
+      "stock_code": "02666",
+      "bond_code": "",
+      "region": "待补充",
+      "industry": "待补充",
+      "announcement_date": "2026-12-24",
+      "title": "有關本公司的全資附屬公司通用環球國際融資租賃（天津）有限公司於中國境內公開發行公司債（第一期）的公告",
+      "source": "港交所披露易",
+      "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400982_c.pdf",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400982_c.pdf",
+      "matched_keywords": [
+        "融資租賃"
+      ],
+      "matched_position": "标题+正文",
+      "announcement_type": "融资租赁交易",
+      "lease_role": "交易对手",
+      "amount": "40億元",
+      "term": "未披露",
+      "counterparty": "未披露",
+      "leased_asset": "未披露",
+      "related_party": "未披露",
+      "guarantee_or_collateral": "未披露",
+      "summary": "環球醫療公告涉及融资租赁交易，角色为交易对手，金额40億元。",
+      "risk_labels": [],
+      "review_status": "已复核官方公告",
+      "snippets": [
+        "[标题] 有關本公司的全資附屬公司通用環球國際融資租賃（天津）有限公司於中國境內公開發行公司債（第一期）的公告",
+        "[正文] AL GROUP COMPANY LIMITED （於香港註冊成立的有限公司） （股份代號：2666） 有關本公司的全資附屬公司通用環球國際融資租賃（天津）有限公司於中國境內公開發行公司債（第一期）的公告本公告乃由通用環球醫療集團有限公司（「本公司」）根據香港聯合交易所有限公司證券上市規則（「上市規則」）第13.09(2)(a)條及香港法例第571章證券及期貨條例第XIVA部內幕消息條"
+      ],
+      "attention_level": "B",
+      "notes": "披露易官方标题搜索"
+    },
+    {
+      "id": "hkex:2026122401244",
+      "subject_name": "立德教育",
+      "subject_type": "港股上市公司",
+      "stock_code": "01449",
+      "bond_code": "",
+      "region": "待补充",
+      "industry": "待补充",
+      "announcement_date": "2026-12-24",
+      "title": "須予披露交易融資租賃安排（海爾）",
+      "source": "港交所披露易",
+      "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122401244_c.pdf",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122401244_c.pdf",
+      "matched_keywords": [
+        "融資租賃"
+      ],
+      "matched_position": "标题+正文",
+      "announcement_type": "融资租赁交易",
+      "lease_role": "交易对手",
+      "amount": "未披露",
+      "term": "未披露",
+      "counterparty": "未披露",
+      "leased_asset": "未披露",
+      "related_party": "未披露",
+      "guarantee_or_collateral": "未披露",
+      "summary": "立德教育公告涉及融资租赁交易，角色为交易对手。",
+      "risk_labels": [
+        "利率未披露"
+      ],
+      "review_status": "已复核官方公告",
+      "snippets": [
+        "[标题] 須予披露交易融資租賃安排（海爾）"
+      ],
+      "attention_level": "C",
+      "notes": "披露易官方标题搜索"
+    },
     {
       "id": "hkex:2026122300966",
       "subject_name": "中國誠通發展集團",
