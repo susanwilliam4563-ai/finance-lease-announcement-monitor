@@ -1,7 +1,44 @@
 {
-  "generated_at": "2026-12-25 17:44:14",
-  "count": 4554,
+  "generated_at": "2026-12-27 14:33:08",
+  "count": 4555,
   "records": [
+    {
+      "id": "hkex:2026122700068",
+      "subject_name": "環球醫療",
+      "subject_type": "港股上市公司",
+      "stock_code": "02666",
+      "bond_code": "",
+      "region": "待补充",
+      "industry": "待补充",
+      "announcement_date": "2026-12-27",
+      "title": "有關本公司的全資附屬公司通用環球國際融資租賃（天津）有限公司取消於中國境內公開發行二零二六年第一期公司債券的公告",
+      "source": "港交所披露易",
+      "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700068_c.pdf",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700068_c.pdf",
+      "matched_keywords": [
+        "融資租賃"
+      ],
+      "matched_position": "标题+正文",
+      "announcement_type": "融资租赁交易",
+      "lease_role": "交易对手",
+      "amount": "未披露",
+      "term": "未披露",
+      "counterparty": "未披露",
+      "leased_asset": "未披露",
+      "related_party": "未披露",
+      "guarantee_or_collateral": "未披露",
+      "summary": "環球醫療公告涉及融资租赁交易，角色为交易对手。",
+      "risk_labels": [
+        "利率未披露"
+      ],
+      "review_status": "已复核官方公告",
+      "snippets": [
+        "[标题] 有關本公司的全資附屬公司通用環球國際融資租賃（天津）有限公司取消於中國境內公開發行二零二六年第一期公司債券的公告",
+        "[正文] AL GROUP COMPANY LIMITED （於香港註冊成立的有限公司） （股份代號：2666） 有關本公司的全資附屬公司通用環球國際融資租賃（天津）有限公司取消於中國境內公開發行二零二六年第一期公司債券的公告本公告乃由通用環球醫療集團有限公司（「本公司」）根據香港聯合交易所有限公司證券上市規則（「上市規則」）第13.09(2)(a)條及香港法例第571章證券及期貨條例第XIVA"
+      ],
+      "attention_level": "C",
+      "notes": "披露易官方标题搜索"
+    },
     {
       "id": "cninfo:1225746668",
       "subject_name": "协创数据",
